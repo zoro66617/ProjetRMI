@@ -1,0 +1,15 @@
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+# IDE
+/.idea/
+/.vscode/
+/*.iml
+
+# Build
+/build/
+/out/
